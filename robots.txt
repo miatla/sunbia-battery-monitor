@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://miatla.github.io/sunbia-battery-monitor/sitemap.xml

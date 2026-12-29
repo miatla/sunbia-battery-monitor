@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="58" height="130" viewBox="0 0 58 130" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Group 2">
+<path id="Vector" d="M6.55172 11.6466C3.48559 11.6466 1 14.1863 1 17.3193L1 123.327C1 126.46 3.4856 129 6.55173 129H51.4483C54.5144 129 57 126.46 57 123.327L57 17.3193C57 14.1863 54.5144 11.6466 51.4483 11.6466H39.6207V3.21212C39.6207 1.9904 38.6303 1 37.4086 1L20.5914 1C19.3697 1 18.3793 1.9904 18.3793 3.21212V11.6466H6.55172Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<g id="Mask group">
+<mask id="mask0_0_8" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="1" y="1" width="56" height="128">
+<rect id="Rectangle 5" x="1.2666" y="1" width="55.4667" height="128" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_0_8)">
+<g id="Vector_2">
+<use xlink:href="#stroke0_0_8" fill="#D9D9D9"/>
+<use xlink:href="#stroke0_0_8" fill="url(#paint0_linear_0_8)"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_8" x1="28.9999" y1="26.8876" x2="28.9999" y2="129" gradientUnits="userSpaceOnUse">
+<stop stop-color="#64FB75"/>
+<stop offset="1" stop-color="#09AF1B"/>
+</linearGradient>
+<path id="stroke0_0_8" d="M56.7333 17.3193C56.7333 14.1863 54.2714 11.6466 51.2344 11.6466H39.5195V3.21212C39.5195 1.9904 38.5291 1 37.3074 1L20.6925 1C19.4708 1 18.4804 1.9904 18.4804 3.21212V11.6466H6.76545C3.72852 11.6466 1.2666 14.1863 1.2666 17.3193L1.2666 123.327C1.2666 126.46 3.72852 129 6.76546 129H51.2344C54.2714 129 56.7333 126.46 56.7333 123.327L56.7333 17.3193Z"/>
+</defs>
+</svg>
